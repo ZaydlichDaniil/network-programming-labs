@@ -1,25 +1,10 @@
-# ЛР1. Робота з HTTP протоколом, запитами та публічними API
+# Мережне програмування — лабораторні роботи
 
-| Пункт | Що зроблено | Файл |
+Зайдліч Данііл, група ІСТ-23-1
+
+| ЛР | Тема | Папка |
 |---|---|---|
-| 1 | Запит курсу в Postman | див. нижче |
-| 2 | Курс USD та EUR за попередній тиждень через `requests` | `nbu_rates.py` |
-| 3 | Графік зміни курсів (`matplotlib`) | `nbu_rates.py` → `rates_chart.png` |
-| 4 | Telegram через `telethon`: учасники чату, відправка повідомлення | `tg_client.py` |
-
-## п.1 — Postman
-New → HTTP Request → метод **GET**, адреса (дати підставити свої, формат РРРРММДД):
-
-```
-https://bank.gov.ua/NBU_Exchange/exchange_site?start=20261116&end=20261122&valcode=usd&sort=exchangedate&order=asc&json
-```
-
-Send → у вкладці Body буде JSON-масив, по одному об'єкту на кожен день (`exchangedate`, `cc`, `rate`).
-Без параметра `json` НБУ віддає XML.
-
-## Запуск
-```
-pip install requests matplotlib telethon
-python nbu_rates.py
-python tg_client.py
-```
+| ЛР1 | Робота з HTTP протоколом, запитами та публічними API | [lab1](lab1) |
+| ЛР2 | Веб-сервер на Flask | [lab2](lab2) |
+| ЛР3 | Проектування REST API (каталог спортивного магазину) | [lab3](lab3) |
+| ЛР4 | Робота з сокетами (echo-сервер і клієнт на socket API) | [lab4](lab4) |
